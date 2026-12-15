@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#ffe4ed" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="icon-180.png" />
+    <title>岚岚兔 · 兔兔娃娃机</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="icon.svg" />
+  </head>
+  <body>
+    <div id="sky"></div>
+    <header>
+      <button id="home">
+        <img src="icon.svg" alt="" /><b
+          >岚岚兔<small>LANLAN BUNNY</small></b
+        ></button
+      ><button id="coins"></button
+      ><button id="book" title="兔兔图鉴" aria-label="图鉴"></button
+      ><button id="room" title="收藏馆" aria-label="收藏馆"></button
+      ><button id="settings" title="设置" aria-label="设置"></button>
+    </header>
+    <main id="stage"><canvas></canvas></main>
+    <div id="game">
+      <div id="selector">
+        <button id="theme">奶油草莓屋</button
+        ><button id="mode">治愈模式</button>
+      </div>
+      <div id="pad">
+        <button data-dir="0,-1">▲</button><button data-dir="-1,0">◀</button
+        ><button data-dir="1,0">▶</button><button data-dir="0,1">▼</button
+        ><i></i>
+      </div>
+      <div id="views">
+        <button id="left">‹</button><button id="view">正面</button
+        ><button id="right">›</button>
+      </div>
+      <button id="grab">抓！</button>
+      <div id="tip">移动摇杆瞄准 · 拖动画面换视角</div>
+    </div>
+    <section id="prize" hidden>
+      <div id="rarity"></div>
+      <h1></h1>
+      <p></p>
+      <div id="tools"></div>
+      <div id="actions"></div>
+    </section>
+    <div id="notice">正在缝好最后一只兔耳朵…</div>
+    <dialog></dialog>
+    <script type="module" src="game.js"></script>
+  </body>
+</html>
