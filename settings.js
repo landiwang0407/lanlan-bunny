@@ -17,6 +17,14 @@ export function validate(d) {
     !d.counts.every((x) => int(x, 99999999)) ||
     !int(d.coins, 1e9) ||
     !int(d.theme, 4) ||
+    !int(d.track ?? 0, 2) ||
+    (d.gift !== undefined && typeof d.gift !== "boolean") ||
+    !d.style ||
+    typeof d.style !== "object" ||
+    Array.isArray(d.style) ||
+    !d.records ||
+    typeof d.records !== "object" ||
+    Array.isArray(d.records) ||
     !int(d.round, 1e8) ||
     !int(d.decor, 2) ||
     !int(d.music, 100) ||
@@ -32,6 +40,8 @@ export function validate(d) {
       !int(+i, 17) ||
       i !== String(+i) ||
       !v ||
+      typeof v !== "object" ||
+      Array.isArray(v) ||
       !int(v.hat ?? 0, 2) ||
       !int(v.coat ?? 0, 3) ||
       typeof (v.name ?? "") !== "string" ||

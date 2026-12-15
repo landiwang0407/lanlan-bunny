@@ -1,4 +1,4 @@
-const name = "lanlan-machine-1.0.1";
+const name = "lanlan-machine-1.0.2";
 const assets = [
   "./",
   "index.html",

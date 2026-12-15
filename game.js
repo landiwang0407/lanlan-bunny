@@ -754,7 +754,7 @@ $("#theme").onclick = () => {
       "选择娃娃机",
       "收集不同兔兔，解锁下一间小屋。",
       Object.fromEntries(
-        themes.map(([n, , , , v], i) => [
+        themes.map(([n, , , , , v], i) => [
           total() >= v ? n : n + " · " + v + " 款解锁",
           () => {
             if (total() < v) return;
